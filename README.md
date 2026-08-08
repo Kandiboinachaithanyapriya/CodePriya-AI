@@ -149,6 +149,8 @@ Analyze project health
 
 Quickly understand submitted projects
 
+It also analyze the problem statement with upload folders and repositories it acts like a judge.
+
 Review architecture
 
 Examine technical implementation
